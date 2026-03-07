@@ -1,4 +1,4 @@
-import { useForm, router, usePage } from "@inertiajs/react";
+import { router, useForm, usePage } from "@inertiajs/react";
 
 export default function Todos({ todos }) {
   const { errors } = usePage().props;
@@ -62,6 +62,7 @@ export default function Todos({ todos }) {
               {todo.title}
             </span>
             <button
+              type="button"
               onClick={() => handleDelete(todo)}
               className="text-sm text-red-500 hover:text-red-700"
             >
