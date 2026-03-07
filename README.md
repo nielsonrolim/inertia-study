@@ -10,26 +10,34 @@ A study project exploring [Inertia.js](https://inertiajs.com/) with Rails and Re
 
 ## Prerequisites
 
-- [mise](https://mise.jdx.dev/) (or install Ruby 4.0.1 and Node LTS manually)
+- Ruby 4.0.1 and Node.js LTS, using one of:
+  - [mise](https://mise.jdx.dev/) — reads `mise.toml`
+  - [asdf](https://asdf-vm.com/) — reads `.tool-versions`
+  - [rbenv](https://github.com/rbenv/rbenv) — reads `.ruby-version`
 - Docker and Docker Compose (for PostgreSQL)
 
 ## Setup
 
-1. **Install dependencies**
+1. **Install Ruby and Node**
 
 ```sh
-mise install          # installs Ruby and Node versions
-bundle install        # Ruby gems
-npm install           # Node packages
+mise install           # or: asdf install
 ```
 
-2. **Start PostgreSQL**
+2. **Install dependencies**
+
+```sh
+bundle install         # Ruby gems
+npm install            # Node packages
+```
+
+3. **Start PostgreSQL**
 
 ```sh
 docker compose up -d
 ```
 
-3. **Create and migrate the database**
+4. **Create and migrate the database**
 
 ```sh
 bin/rails db:create
