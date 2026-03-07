@@ -8,7 +8,9 @@
   "dependencies": {
     "@inertiajs/core": "^2.3.17",
     "@inertiajs/react": "^2.3.17",
+    "@tailwindcss/vite": "^4.2.1",
     "@vitejs/plugin-react-swc": "^4.2.3",
+    "tailwindcss": "^4.2.1",
     "undefined": "^0.1.0"
   }
 }
